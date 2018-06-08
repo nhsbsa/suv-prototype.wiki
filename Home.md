@@ -1,5 +1,3 @@
-Welcome to the suv-prototype wiki!
-
 **Version 0 - September ‘17**
 
 Before starting the Single User View design I investigated how other similar services had designed their internal views. This seemed like a good starting point as the designs will likely have been iterated and improved from usability testing and research on similar users. This makes my designs less assumption based and more user centric from the start.
@@ -12,7 +10,7 @@ Following from our User Research we found that a number of patients have multipl
 
 When we tested these designs it was clear that the customer based view was the view that the users preferred. This view made the most sense to the user and allowed for more tabs to be seen at once. This further reduction of “clicking around” was one of the reasons that the users preferred the view. This also gives agents more context of the overall picture when viewing multpile penalty charges e.g. from the notes on a record.
 
-**Version 2 - January ‘18 **
+**Version 2 - January ‘18**
 
 Version 2 underwent relatively minor amendments with the intention of testing the customer based view on its own. In addition to this we wanted to investigate how agents interact with Penalty Charge records. We added some dummy links so we couldobserve agents behaviour towards those links. Questions that wanted to ask included: Do they look for this functionality? can they find it? What do they expect to happen when they click on these links?
 
